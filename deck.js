@@ -13,8 +13,8 @@ export function createDeck() {
         }
     }
     for (let i = 0; i < 4; i++) {
-        deck.push({color: "wild", temp_color: null, value: "wild"});
-        deck.push({color: "wild", temp_color: null, value: "draw4"});
+        deck.push({color: "wild", value: "wild"});
+        deck.push({color: "wild", value: "draw4"});
     }
 
     return deck;
